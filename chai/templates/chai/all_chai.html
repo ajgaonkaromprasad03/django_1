@@ -1,0 +1,18 @@
+{% extends  "layout.html" %}
+
+{% block title%}
+Home Page
+{% endblock %}
+
+{% block content%}
+<h1 style="color: white"> All Chai for yuuu</h1>
+<div class = "grid grid-cols-3 gap-4">
+{% for chai in chais %} 
+<div class = "chai-item"> 
+    <img src = "{{chai.image.url}}" alt = "">
+    <h3> {{chai.name}}</h3>
+</div>
+{% endfor %}
+
+</div>
+{% endblock %}
